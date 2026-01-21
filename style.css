@@ -1,0 +1,210 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;800&display=swap");
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Montserrat';
+    background-color: #171115;
+    overflow-x: hidden;
+}
+li{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+
+}
+img{
+    width: 100%;
+}
+.header_main_site{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    padding-top: 1rem;
+    margin: 0 auto;
+    align-items: center;
+}
+.dots_pattern{
+    width: 128px;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+.navigation_site{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.navigation_site li a{
+    color: #fff;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+}
+.navigation_site li a:hover{
+    border: 2px solid #7522a2;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+}
+.logo{
+    width: 80px;
+}
+.active_link{
+    background-color: #7522a2;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+}
+.circle_shadow{
+    background-color: #650859;
+    height: 15rem;
+    width: 15rem;
+    border-radius: 100%;
+    filter: blur(50px);
+    position: absolute;
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+    -webkit-filter: blur(50px);
+    z-index: -1;
+}
+.position_left{
+    left: -86px;
+    top: -94px;
+}
+.position_right{
+    bottom: -44px;
+    right: -97px;
+}
+.section_site{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+.main_img{
+    width: 37rem;
+    position: absolute;
+    right: 3rem;
+    bottom: -8px;
+}
+.content{
+    color: #fff;
+    display: inline-block;
+    padding-left: 10%;
+}
+.content h1{
+    font-size: 5rem;
+}
+.content button{
+    background-color: transparent;
+    border: 2px solid #7522a2;
+    color: #fff;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+}
+.content button:hover{
+    background-color: #7522a2;
+    
+}
+.content p{
+    font-size: 0.7rem;
+    width: 61%;
+    margin-top: 13px;
+}
+.sid{
+    display: flex;
+    color: #fff;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 100vh;
+    align-items: center;
+    left: 0;
+    top: 0;
+    position: absolute;
+}
+.sid span{
+    transform: rotate(90deg);
+    margin-top: 5rem;
+    -webkit-transform: rotate(90deg);
+    -moz-transform: rotate(90deg);
+    -ms-transform: rotate(90deg);
+    -o-transform: rotate(90deg);
+}
+.width_arrow{
+    width: 40px;
+}
+.icon-sid ul li{
+    background-color: #fff;
+    color: #7522a2;
+    padding: 3px;
+    border-radius: 100%;
+    font-size: 1.2rem;
+    width: 25px;
+    height: 25px;
+    text-align: center;
+    line-height: 31px;
+    margin-bottom: 10px;
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+    transition: all 0.2s ease;
+    -webkit-transition: all 0.2s ease;
+    -moz-transition: all 0.2s ease;
+    -ms-transition: all 0.2s ease;
+    -o-transition: all 0.2s ease;
+    cursor: pointer;
+}
+.icon-sid ul li:hover{
+    background-color: #7522a2;
+    color: #fff;
+}
+.sid img{
+    animation: updown 0.5s linear infinite alternate;
+    -webkit-animation: updown 0.5s linear infinite alternate;
+}
+@keyframes updown{
+    100%{
+        transform: translateY(2rem);
+        -webkit-transform: translateY(2rem);
+        -moz-transform: translateY(2rem);
+        -ms-transform: translateY(2rem);
+        -o-transform: translateY(2rem);
+}
+}
+.dots_bottom_left{
+    width: 128px;
+    position: absolute;
+    bottom: -90px;
+    left: -17px;
+}
+@media screen and (max-width:999px) {
+    .navigation_site{
+        width: 57%;
+    }
+    .main_img{
+        width: 20rem;
+        bottom: -55px;
+        right: -5rem;
+    }
+    .content{
+        padding-left: 17%;
+    }
+    .content h1{
+        font-size: 2rem;
+    }
+    
+}
